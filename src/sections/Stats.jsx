@@ -82,11 +82,11 @@ export default function Stats() {
                   whileInView={{ opacity: 1, y: 0 }}
                   transition={{ duration: 0.6, delay: i * 0.15 }}
                   viewport={{ once: true }}
-                  className="bg-[#6f7f3a] text-white w-[220px] h-[220px]
+                  className="bg-[#6f7f3a] text-white w-[170px] h-[170px]
                              flex flex-col items-center justify-center"
                 >
                   {/* ICON */}
-                  <div className="text-xl mb-2 opacity-60">
+                  <div className="text-xl mb-1 opacity-60">
                     {item.icon}
                   </div>
 
@@ -96,7 +96,7 @@ export default function Stats() {
                   </p>
 
                   {/* NUMBER */}
-                  <div className="mt-4 text-5xl font-bold font-montserrat">
+                  <div className="mt-4 text-4xl font-bold font-montserrat">
                     <Counter value={item.value} />
                   </div>
                 </motion.div>

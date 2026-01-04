@@ -1,10 +1,10 @@
 export default function Footer() {
   return (
     <footer className="bg-[#2f2f2f] text-gray-300">
-      <div className="max-w-7xl mx-auto px-6 py-20">
+      <div className="max-w-7xl mx-auto px-6 py-6">
 
         {/* TOP */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
 
           {/* BRAND */}
           <div>
@@ -45,16 +45,14 @@ export default function Footer() {
         </div>
 
         {/* DIVIDER */}
-        <div className="my-12 h-px bg-gray-600/40" />
+        <div className="my-6 h-px bg-gray-600/40" />
 
         {/* BOTTOM */}
         <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-400">
           <p>
             © {new Date().getFullYear()} Design Studio. All rights reserved.
           </p>
-          <p className="mt-4 md:mt-0">
-            Images from <span className="underline">Freepik</span>
-          </p>
+          
         </div>
 
       </div>
